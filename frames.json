@@ -1,0 +1,166 @@
+{
+    "version":  1,
+    "updated":  "2026-11-30 02:18",
+    "frames":  [
+                   {
+                       "slot":  1,
+                       "file":  "photos/01.jpg",
+                       "caption":  "Frame 01 · Hallway",
+                       "on":  true,
+                       "shape":  "2:3",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  2,
+                       "file":  "photos/02.jpg",
+                       "caption":  "Frame 02 · Hallway",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  3,
+                       "file":  "photos/03.jpg",
+                       "caption":  "Frame 03 · Hallway",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  4,
+                       "file":  "photos/04.jpg",
+                       "caption":  "Frame 04 · Hallway",
+                       "on":  true,
+                       "shape":  "2:3",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  5,
+                       "file":  "photos/05.jpg",
+                       "caption":  "Frame 05 · Hallway",
+                       "on":  true,
+                       "shape":  "1:1",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  6,
+                       "file":  "photos/06.jpg",
+                       "caption":  "Frame 06 · Hallway",
+                       "on":  true,
+                       "shape":  "1:1",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  7,
+                       "file":  "photos/07.jpg",
+                       "caption":  "Frame 07 · Hallway",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  8,
+                       "file":  "photos/08.jpg",
+                       "caption":  "Frame 08 · Hallway",
+                       "on":  true,
+                       "shape":  "2:3",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  9,
+                       "file":  "photos/09.jpg",
+                       "caption":  "Frame 09 · Hallway",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  10,
+                       "file":  "photos/10.jpg",
+                       "caption":  "Frame 10 · Hallway",
+                       "on":  true,
+                       "shape":  "2:3",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  11,
+                       "file":  "photos/11.jpg",
+                       "caption":  "Frame 11 · Hallway",
+                       "on":  true,
+                       "shape":  "2:3",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  12,
+                       "file":  "photos/12.jpg",
+                       "caption":  "Frame 12 · Hallway",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  13,
+                       "file":  "photos/13.jpg",
+                       "caption":  "Frame 13 · Hallway",
+                       "on":  true,
+                       "shape":  "1:1",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  14,
+                       "file":  "photos/14.jpg",
+                       "caption":  "Frame 14 · Hallway",
+                       "on":  true,
+                       "shape":  "1:1",
+                       "room":  "Hallway"
+                   },
+                   {
+                       "slot":  15,
+                       "file":  "photos/15.jpg",
+                       "caption":  "Frame 15 · Living",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Living"
+                   },
+                   {
+                       "slot":  16,
+                       "file":  "photos/16.jpg",
+                       "caption":  "Frame 16 · Living",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Living"
+                   },
+                   {
+                       "slot":  17,
+                       "file":  "photos/17.jpg",
+                       "caption":  "Frame 17 · Bedroom",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Bedroom"
+                   },
+                   {
+                       "slot":  18,
+                       "file":  "photos/18.jpg",
+                       "caption":  "Frame 18 · Bedroom",
+                       "on":  true,
+                       "shape":  "2:3",
+                       "room":  "Bedroom"
+                   },
+                   {
+                       "slot":  19,
+                       "file":  "photos/19.jpg",
+                       "caption":  "Frame 19 · Den",
+                       "on":  true,
+                       "shape":  "3:2",
+                       "room":  "Den"
+                   },
+                   {
+                       "slot":  20,
+                       "file":  "photos/20.jpg",
+                       "caption":  "Frame 20 · Kitchen",
+                       "on":  true,
+                       "shape":  "1:1",
+                       "room":  "Kitchen"
+                   }
+               ]
+}
