@@ -1,166 +1,585 @@
 {
-    "version":  1,
-    "updated":  "2026-11-30 02:18",
+    "version":  2,
+    "updated":  "2026-12-03 02:50",
+    "pool":  60,
+    "photos":  [
+                   {
+                       "file":  "photos/01.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/02.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/03.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/04.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/05.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/06.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/07.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/08.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/09.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/10.jpg",
+                       "caption":  "",
+                       "aspect":  0.5625,
+                       "width":  864,
+                       "height":  1536,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/11.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/12.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/13.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/14.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/15.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/16.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/17.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/18.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/19.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/20.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/21.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/22.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/23.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/24.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/25.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/26.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/27.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/28.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/29.jpg",
+                       "caption":  "",
+                       "aspect":  0.5625,
+                       "width":  864,
+                       "height":  1536,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/30.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/31.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/32.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/33.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/34.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/35.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/36.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/37.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/38.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/39.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/40.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/41.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/42.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/43.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/44.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/45.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/46.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/47.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/48.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/49.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/50.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/51.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   },
+                   {
+                       "file":  "photos/52.jpg",
+                       "caption":  "",
+                       "aspect":  1.7778,
+                       "width":  1536,
+                       "height":  864,
+                       "on":  true
+                   }
+               ],
     "frames":  [
                    {
                        "slot":  1,
-                       "file":  "photos/01.jpg",
-                       "caption":  "Frame 01 · Hallway",
-                       "on":  true,
                        "shape":  "2:3",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/01.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  2,
-                       "file":  "photos/02.jpg",
-                       "caption":  "Frame 02 · Hallway",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/02.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  3,
-                       "file":  "photos/03.jpg",
-                       "caption":  "Frame 03 · Hallway",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/03.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  4,
-                       "file":  "photos/04.jpg",
-                       "caption":  "Frame 04 · Hallway",
-                       "on":  true,
                        "shape":  "2:3",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/04.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  5,
-                       "file":  "photos/05.jpg",
-                       "caption":  "Frame 05 · Hallway",
-                       "on":  true,
                        "shape":  "1:1",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/05.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  6,
-                       "file":  "photos/06.jpg",
-                       "caption":  "Frame 06 · Hallway",
-                       "on":  true,
                        "shape":  "1:1",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/06.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  7,
-                       "file":  "photos/07.jpg",
-                       "caption":  "Frame 07 · Hallway",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/07.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  8,
-                       "file":  "photos/08.jpg",
-                       "caption":  "Frame 08 · Hallway",
-                       "on":  true,
                        "shape":  "2:3",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/08.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  9,
-                       "file":  "photos/09.jpg",
-                       "caption":  "Frame 09 · Hallway",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/09.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  10,
-                       "file":  "photos/10.jpg",
-                       "caption":  "Frame 10 · Hallway",
-                       "on":  true,
                        "shape":  "2:3",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/10.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  11,
-                       "file":  "photos/11.jpg",
-                       "caption":  "Frame 11 · Hallway",
-                       "on":  true,
                        "shape":  "2:3",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/11.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  12,
-                       "file":  "photos/12.jpg",
-                       "caption":  "Frame 12 · Hallway",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/12.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  13,
-                       "file":  "photos/13.jpg",
-                       "caption":  "Frame 13 · Hallway",
-                       "on":  true,
                        "shape":  "1:1",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/13.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  14,
-                       "file":  "photos/14.jpg",
-                       "caption":  "Frame 14 · Hallway",
-                       "on":  true,
                        "shape":  "1:1",
-                       "room":  "Hallway"
+                       "room":  "Hallway",
+                       "on":  true,
+                       "file":  "photos/14.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  15,
-                       "file":  "photos/15.jpg",
-                       "caption":  "Frame 15 · Living",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Living"
+                       "room":  "Living",
+                       "on":  true,
+                       "file":  "photos/15.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  16,
-                       "file":  "photos/16.jpg",
-                       "caption":  "Frame 16 · Living",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Living"
+                       "room":  "Living",
+                       "on":  true,
+                       "file":  "photos/16.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  17,
-                       "file":  "photos/17.jpg",
-                       "caption":  "Frame 17 · Bedroom",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Bedroom"
+                       "room":  "Bedroom",
+                       "on":  true,
+                       "file":  "photos/17.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  18,
-                       "file":  "photos/18.jpg",
-                       "caption":  "Frame 18 · Bedroom",
-                       "on":  true,
                        "shape":  "2:3",
-                       "room":  "Bedroom"
+                       "room":  "Bedroom",
+                       "on":  true,
+                       "file":  "photos/18.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  19,
-                       "file":  "photos/19.jpg",
-                       "caption":  "Frame 19 · Den",
-                       "on":  true,
                        "shape":  "3:2",
-                       "room":  "Den"
+                       "room":  "Den",
+                       "on":  true,
+                       "file":  "photos/19.jpg",
+                       "caption":  ""
                    },
                    {
                        "slot":  20,
-                       "file":  "photos/20.jpg",
-                       "caption":  "Frame 20 · Kitchen",
-                       "on":  true,
                        "shape":  "1:1",
-                       "room":  "Kitchen"
+                       "room":  "Kitchen",
+                       "on":  true,
+                       "file":  "photos/20.jpg",
+                       "caption":  ""
                    }
                ]
 }
